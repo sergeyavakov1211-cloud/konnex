@@ -1,0 +1,6 @@
+curl_cffi>=0.7.0
+tweepy>=4.14.0
+eth-account>=0.11.0
+web3>=6.0.0
+substrate-interface>=1.7.0
+scalecodec>=1.2.0
